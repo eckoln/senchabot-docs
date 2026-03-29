@@ -68,6 +68,17 @@ export default defineConfig({
     ],
     [
       'script',
+      {
+        src: 'https://widget.kaly.dev/kaly-widget-bundle.js',
+        'data-project-public-key': 'pk_22673f1f55e3977d0f791cfd',
+        'data-project-name': 'Senchabot',
+        "data-project-color": "#20AB8C",
+        "data-project-logo": "https://senchabot.com/senchabot-logo.svg",
+        async: ""
+      }
+    ],
+    [
+      'script',
       {},
       `window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
